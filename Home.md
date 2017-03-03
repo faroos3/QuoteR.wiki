@@ -1,4 +1,4 @@
-# Welcome to the courseproject wiki!
+# Welcome to the QuoteR wiki!
 
 This is the repo for Samad Farooqui and Jarod George's Introduction to Open Source Project for the S'17 term at RPI. 
 
