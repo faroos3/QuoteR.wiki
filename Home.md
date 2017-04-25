@@ -25,5 +25,4 @@ As far as Samad could find, there wasn't too much to help you with this that act
 Similar to what's stated above, the end product will be an application that will be able to compare your text input to audio input and display the differences. It will also help people memorize speeches with their voice. The APIs will definitely make life easier, and we're expecting it to be very useful for those who need to memorize stuff for school or a business presentation. Web scraping and the game mentioned above are not goals for this semester, but they are possible for future projects. 
 
 ## Timeline
-* Week 1: Learning technology and basic prototypes
-* Week 2: Meet with team and give feedback and help others with their assignments
+https://github.com/faroos3/QuoteR/wiki/Timeline
