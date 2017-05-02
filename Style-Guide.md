@@ -1,0 +1,2 @@
+# Pep8 Compliance 
+All python files in this project are pep8 compliant. Pep8 is a style guide for python code. Please be sure any other files made or edits changed are also pep8 compliant. This can be done using pep8 and autopep8, which instructions on how to use can be found in the Dependencies and Installation page of this wiki. 
