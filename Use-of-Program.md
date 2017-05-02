@@ -7,4 +7,4 @@ The window should appear after this.
 3. Click the Instruct page for instructions on how to use the audio input. Basically just says to wait 5 seconds to notify finished input. 
 4. Click ready to be brought to the Speech page. Then, click the start button and begin stating stuff. The console will show what it thinks you said as well. REMEMBER TO WAIT 5 SECONDS! 
 5. Click the Comparison button in the top left in order to be brought to the comparison page. Load the input text using the Load Input Text button to load your input text. Then, hit the Load Audio Text button to see what QuoteR thinks you said, and highlights the differences there between the two. 
-7. Repeat steps 2 - 7 for multiple inputs. 
+6. Repeat steps 2 - 5 for multiple inputs. 
