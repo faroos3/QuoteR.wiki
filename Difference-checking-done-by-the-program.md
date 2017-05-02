@@ -34,3 +34,15 @@ The function will work the ultimate list of DiffWords to be parsed later.
 
 ### same_length_list(words1, words2)
 This is the helper function that is called by get_DiffWords if the two lengths are the same length. For every word in the first list, it checks to see if it is in the second list. If they are equal, then it creates an appropriate DiffWord and appends it to a master list of DiffWords. Otherwise, it will create two DiffWords with their appropriate properties from their respective places, and append them one after the other. It will return a list of all the DiffWords after that. 
+
+###diff_length_list(words2, words1) 
+This uses an offset in order to help keep track of words and indexes. for the length of the shorter list, if the word is the same, it's the same process as same_length_list. If it is different, one is added to the offset, and the offset is what is used +i in order to account for the indices, while retaining the right information. The DiffWords are all added to a master list of DiffWords and once it is gone through all the words in the shorter list, the list is returned. 
+
+### main code 
+This code is mainly just there for testing purposes. Among other stats like the number of words in each list and what the words actually are, it will then get_DiffWords on the words in each file and then print them out. This was used to used the .txt files found in the directory. 
+
+## test_DiffWord.py 
+This code tests different aspects of the DiffWord class and just makes sure they work. 
+
+## *.txt 
+These .txt files were used by the QuoteR team in order to check the make sure the difference checking was correct. Feel free to add more or remove as seen fit. 
