@@ -2,7 +2,7 @@
 
 These are the dependencies needed to run the program. All of our development was done on Linux machines - other operating system results may vary. 
 
-## For the speech recognition stuff: 
+## For the speech recognition: 
 1. Make sure python 2.7 is installed. Python 2.7 usually comes standard is most Linux distrobutions, but installation instructions can be found here: https://www.python.org/download/releases/2.7/
 2. Make sure pip is installed - this will be needed for all python packages. Instructions can be found here: https://pip.pypa.io/en/stable/installing/
 3.. Install pyAudio, which can be done by apt-get install pyAudio. More detail is found in https://people.csail.mit.edu/hubert/pyaudio/. 
