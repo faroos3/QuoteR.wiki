@@ -28,4 +28,9 @@ This is where the DiffWord class is listed, and where the main difference checki
 This function returns a list of words to work with. f is a file to parse. It should be a file with one string, and works for files of .txt format. It does work with multiple lines as well. It takes each line of the file and splits it into a list. Then, it takes all the words and cleans up the punctuation or any other issues it may have. It then lowers each word in order to turn it into an easier format to parse later. It will append each word to a master list of all the words later. 
 
 ### get_DiffWords(words1, words2) 
-Arguably one of the most important functions. 
+Arguably one of the most important functions. As input, it takes two lists of strings. It then computes the length of these words and compares them, with same_length being a boolean if the lists are of the same length or not. If they are the same length, then the function will call same_length_list(words1, words2) which is described below. If they are not, then it will call diff_length_list(arg1, arg2) depending on which one is of a longer length. arg1 should be the longer list. 
+
+The function will work the ultimate list of DiffWords to be parsed later. 
+
+### same_length_list(words1, words2)
+This is the helper function that is called by get_DiffWords if the two lengths are the same length. For every word in the first list, it checks to see if it is in the second list. If they are equal, then it creates an appropriate DiffWord and appends it to a master list of DiffWords. Otherwise, it will create two DiffWords with their appropriate properties from their respective places, and append them one after the other. It will return a list of all the DiffWords after that. 
