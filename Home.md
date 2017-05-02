@@ -17,7 +17,6 @@ As far as Samad could find, there wasn't too much to help you with this that act
 ## Technologies we are using 
 
 * Google Speech API: https://cloud.google.com/speech/
-* CMU Sphinx: http://cmusphinx.sourceforge.net/wiki/
 * Python 2.7
 * TKInter: https://docs.python.org/2/library/tkinter.html
 
