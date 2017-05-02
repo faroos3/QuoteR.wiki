@@ -2,7 +2,7 @@
 
 The program uses a couple functions in order to actually tell which words are different from each other. In the diff_checker folder, there are a couple tools that are used in the main GUI folder. There is a DiffWord.py class, main.py, and a bunch of tests. 
 
-## The DiffWord Class
+## The DiffWord Class in DiffWord.py
 
 DiffWord is a class with a couple of important properties. The init initializes the member variables. They are: 
 * self.word stores the original word. 
@@ -21,3 +21,11 @@ After that, there are just a bunch of observers.
 All in all, a relatively simple class. 
 
 ## diff_checker/main.py
+
+This is where the DiffWord class is listed, and where the main difference checking algorithms are there. They are transported to the GUI folder later to be used there. First, it imports the DiffWord class discussed above. 
+
+### get_words(f) 
+This function returns a list of words to work with. f is a file to parse. It should be a file with one string, and works for files of .txt format. It does work with multiple lines as well. It takes each line of the file and splits it into a list. Then, it takes all the words and cleans up the punctuation or any other issues it may have. It then lowers each word in order to turn it into an easier format to parse later. It will append each word to a master list of all the words later. 
+
+### get_DiffWords(words1, words2) 
+Arguably one of the most important functions. 
